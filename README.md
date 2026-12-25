@@ -1,47 +1,41 @@
-<h3>Terminal Komutları</h3>
+# Terminal Commands (Terminal Komutları)
 
+[![CI](https://github.com/halilozel1903/TerminalKomutlari/actions/workflows/ci.yml/badge.svg)](https://github.com/halilozel1903/TerminalKomutlari/actions/workflows/ci.yml)
 
-<h1>Hepimiz MacOs yada Linux kullanırken terminalde “Ya şunu yapmak için hangi komutu kullanıyorduk?” sorusunu kendine sormuştur.Bende bu soruların cevaplarını aramak için illa Google’ye bu sorularımızı sormayalımda alalım elimize telefonu cevabını direk bulalım dedim.Bir nevi el kitapçığı.İsteyenlerde uygulamayı açıp komutları öğrenmek için okuyabilir.</h1>
+A pocket reference for the Linux terminal, as an Android app in English and Turkish. Written in Kotlin with Jetpack Compose.
 
-<h2>İçinde neler kullandım?</h2>
+The app was made by [Serkan Özaydın](https://github.com/hsmnzaydn) in 2017. This version is a rewrite with the same idea.
 
--Kullanıcıya verileri göstermek için Drawer Menu Activity ve Fragment kullandım
--Verileri json formatına göre düzenledim
--Json formatındaki dosyadan verileri çekmek için Json Parse kullandım
--Kullanıcıya verileri bir liste şeklinde vermek için recyclerview kullandım
--Kullanıcının kendine özel komutları kaydetmesi için SQLite kullandım
--Online komutları çekme ve göndermek için 2 adet get ve set işlemi yapan php dosyası kullandım.Komutları ise mysqlde tuttum.Ve volley kütüphensini.
--Sağ altköşede bulunan menü için Yavskinin FloatAction Buttonunu kullandım
--Online komutlar kısmın recyclerviewda refresh yapmak için swipy kullandım
--Online komutlarda veri çekerken kullandığım load kütüphanesi ise Stateful kütüphanesi
--Komut ekle kısmında ekle butonunu özelleştirmek için sparkın submit butonunu kullandım
+## Screenshots
 
-<h2>Özellikleri Neler?</h2>
+| Commands | Search | In Turkish |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/commands.png" width="220" alt="Commands"> | <img src="docs/screenshots/search.png" width="220" alt="Search"> | <img src="docs/screenshots/commands-tr.png" width="220" alt="In Turkish"> |
 
-<h1>Başlıklar şu şekilde:</h1>
+## Features
 
--Dosya Komutları
--Arama Komutları
--Sıkıştırma Komutları
--FTP Komutları
--Ağ Komutları
--Git Komutları
--İzin Komutları
--Sistem Komutları
--Pacman Komutları
--Milis Linux Komutları
--Fux Project Komutları
+- More than 120 commands in 11 groups: files, text, search, archives, network, system, users and permissions, Git, APT, DNF and Pacman
+- Search in the commands and in what they do
+- One tap copies a command
+- Your own commands, stored on the phone
+- Works without a connection and asks for no permissions
 
-<p>Ekstra olarak özel kullandığınız komutları “Benim Komutlarım” kategorisine ekleyebilirsiniz.Yada herkesle paylaşmak istiyorsanız “Online Komut Ekle” kısmından komutunuzu paylaşabilirsiniz.</p>
+## Add or correct a command
 
-<h3>Uygulama içi görüntüler</h3>
-<img src="https://cdn-images-1.medium.com/max/400/1*LLJ_M0LqZ_s-1VK82EbVbg.png"></img>
-<img src="https://cdn-images-1.medium.com/max/400/1*7Bffje6jyxGk23FW1PMngQ.png"></img>
-<img src="https://cdn-images-1.medium.com/max/400/1*7oldhKHXxp-djYPrHNTUKQ.png"></img>
-<img src="https://cdn-images-1.medium.com/max/400/1*TNTb3fj-v_0rO8zcQ6bVOQ.png"></img>
-<img src="https://cdn-images-1.medium.com/max/400/1*u-7A0UboVmRIvX_zJ51uNg.png"></img>
-<img src="https://cdn-images-1.medium.com/max/400/1*GJPB5vpWoY1oDkMY40-A9w.png"></img>
-<img src="https://cdn-images-1.medium.com/max/400/1*jZByOiaCwG5f4rTGfk6ECA.png"></img>
+All commands are in [`commands.json`](app/src/main/assets/commands.json), with the description in both languages:
 
-İndirmek isteyen olur diye linkini paylaşıyorum:<a src="https://play.google.com/store/apps/details?id=hsmnzaydn.serkanozaydin.net&hl=tr"></a>
+```json
+{"command": "ln -s target link", "does": {"en": "Create a symbolic link to a file or folder", "tr": "Dosya ya da klasöre sembolik bağ oluşturur"}}
+```
 
+A [test](app/src/test/java/hsmnzaydn/serkanozaydin/net/CommandsTest.kt) checks that no command is there twice and that no description is missing.
+
+## Run it
+
+Open the project in a current Android Studio and run the `app` configuration, or build it from the command line with JDK 21:
+
+```bash
+git clone https://github.com/halilozel1903/TerminalKomutlari.git
+cd TerminalKomutlari
+./gradlew installDebug
+```

@@ -1,49 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Terminal Commands</string>
-    <string name="title_activity_drawer">Terminal Commands</string>
-<string name="komut_basligi">explanation</string>
-    <string name="komut_aciklamasi">Statement</string>
-    <string name="komut_kategorisi">Komut Kategorisi</string>
-<string name="ekle">Add</string>
-    <string name="navigation_drawer_open" translatable="false">Open navigation drawer</string>
-    <string name="navigation_drawer_close" translatable="false">Close navigation drawer</string>
-
-    <string name="action_settings">Search</string>
-    <string name="action_refresh">Refresh</string>
-    <string name="reklam_kimligi" translatable="false">ca-app-pub-7491116475843767/1991222737</string>
-    <string name="buyukreklam">ca-app-pub-7491116475843767/5005826397</string>
-
-    <string name="dil_sec">Choose a language</string>
-    <string name="mail_baslik">Subject Of Mail</string>
-    <string name="komut_eklendi">Added Command</string>
-    <string name="komut_gonderildi">Sended Command</string>
-    <string name="online_komut_ekle">Add Online Command</string>
-    <string name="pdfe_aktar">Transfer to PDF</string>
-    <string name="kullanilabilecek_kaynaklar">Sources</string>
-    <string name="diger_uygulamalar">Other Apps</string>
-    <string name="bana_ulas">Contact Me</string>
-    <string name="paylas">Share</string>
-    <string name="oyla">Rating</string>
-    <string name="diğerleri">Others</string>
-
-    <string name="sistem_komutlari">System Commands</string>
-    <string name="arama_komutlari">Search Commands</string>
-    <string name="sikistirma_komutlari">Compression Commands</string>
-    <string name="ftp_komutlari">FTP Commands</string>
-    <string name="ag_komutlari">Network Commands</string>
-    <string name="izin_komutlari">Permission Commands</string>
-    <string name="dosya_komutlari">File Commands</string>
-    <string name="git_komutlari">Git Commands</string>
-    <string name="apt_komutlari">APT Commands</string>
-    <string name="pacman_komutlari">Pacman Commands</string>
-    <string name="milis_komutlari" translatable="false">Milis Komutları</string>
-    <string name="fux_project_komutlari" translatable="false">Fux Project Komutları</string>
-    <string name="yerel_komut_ekle">Add Local Command</string>
-    <string name="online_komutlar">Online Commands</string>
-    <string name="yukleniyor">Loading</string>
-
-    <string name="added_favorite">Added to \"My Commands\"</string>
-    <string name="deleted_favorite">Deleted from \"My Commands\"</string>
-
-
+    <string name="search">Search for a command</string>
+    <string name="all">All</string>
+    <string name="mine">My commands</string>
+    <string name="no_match">No command matches this search.</string>
+    <string name="copy">Copy</string>
+    <string name="add">Add a command</string>
+    <string name="command">Command</string>
+    <string name="does">What it does</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
 </resources>
