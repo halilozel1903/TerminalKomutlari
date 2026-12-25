@@ -8,7 +8,9 @@ The app was made by [Serkan Özaydın](https://github.com/hsmnzaydn) in 2017. Th
 
 ## Screenshots
 
-<!-- shots -->
+| Commands | Search | In Turkish |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/commands.png" width="220" alt="Commands"> | <img src="docs/screenshots/search.png" width="220" alt="Search"> | <img src="docs/screenshots/commands-tr.png" width="220" alt="In Turkish"> |
 
 ## Features
 
