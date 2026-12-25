@@ -1,0 +1,179 @@
+[
+  {
+    "name": {"en": "Files", "tr": "Dosyalar"},
+    "commands": [
+      {"command": "ls -lah", "does": {"en": "List all files, also hidden ones, with sizes that are easy to read", "tr": "Gizli olanlar dahil tüm dosyaları okunur boyutlarla listeler"}},
+      {"command": "ls -R", "does": {"en": "List a folder and all folders in it", "tr": "Bir klasörü ve içindeki tüm klasörleri listeler"}},
+      {"command": "cd folder", "does": {"en": "Go to a folder", "tr": "Bir klasöre geçer"}},
+      {"command": "cd ..", "does": {"en": "Go up one folder", "tr": "Bir üst klasöre çıkar"}},
+      {"command": "cd -", "does": {"en": "Go back to the previous folder", "tr": "Bir önceki klasöre döner"}},
+      {"command": "pwd", "does": {"en": "Show the current folder", "tr": "Bulunduğun klasörü gösterir"}},
+      {"command": "mkdir -p a/b/c", "does": {"en": "Create a folder with all folders above it", "tr": "Bir klasörü üst klasörleriyle birlikte oluşturur"}},
+      {"command": "touch file", "does": {"en": "Create an empty file, or set its date to now", "tr": "Boş bir dosya oluşturur ya da tarihini şimdiye çeker"}},
+      {"command": "cp file copy", "does": {"en": "Copy a file", "tr": "Bir dosyayı kopyalar"}},
+      {"command": "cp -r folder copy", "does": {"en": "Copy a folder with everything in it", "tr": "Bir klasörü içindekilerle kopyalar"}},
+      {"command": "mv old new", "does": {"en": "Move or rename a file or folder", "tr": "Dosya ya da klasörü taşır veya yeniden adlandırır"}},
+      {"command": "rm file", "does": {"en": "Delete a file. There is no way back", "tr": "Bir dosyayı siler. Geri dönüşü yoktur"}},
+      {"command": "rm -r folder", "does": {"en": "Delete a folder with everything in it. There is no way back", "tr": "Bir klasörü içindekilerle siler. Geri dönüşü yoktur"}},
+      {"command": "ln -s target link", "does": {"en": "Create a symbolic link to a file or folder", "tr": "Dosya ya da klasöre sembolik bağ oluşturur"}},
+      {"command": "du -sh folder", "does": {"en": "Show how much space a folder takes", "tr": "Bir klasörün ne kadar yer kapladığını gösterir"}}
+    ]
+  },
+  {
+    "name": {"en": "Text", "tr": "Metin"},
+    "commands": [
+      {"command": "cat file", "does": {"en": "Print a file", "tr": "Bir dosyanın içeriğini yazdırır"}},
+      {"command": "less file", "does": {"en": "Read a long file page by page. Press q to quit", "tr": "Uzun bir dosyayı sayfa sayfa okur. Çıkmak için q"}},
+      {"command": "head -n 20 file", "does": {"en": "Show the first 20 lines", "tr": "İlk 20 satırı gösterir"}},
+      {"command": "tail -f file", "does": {"en": "Show the end of a file, and every new line as it comes", "tr": "Dosyanın sonunu ve eklenen her yeni satırı gösterir"}},
+      {"command": "wc -l file", "does": {"en": "Count the lines", "tr": "Satırları sayar"}},
+      {"command": "sort file | uniq -c", "does": {"en": "Count how often each line is there", "tr": "Her satırın kaç kez geçtiğini sayar"}},
+      {"command": "diff a b", "does": {"en": "Show the differences between two files", "tr": "İki dosya arasındaki farkları gösterir"}},
+      {"command": "sed 's/old/new/g' file", "does": {"en": "Print a file with one text replaced by another", "tr": "Bir metni başkasıyla değiştirerek dosyayı yazdırır"}},
+      {"command": "cut -d, -f1 file.csv", "does": {"en": "Show the first column of a CSV file", "tr": "Bir CSV dosyasının ilk sütununu gösterir"}}
+    ]
+  },
+  {
+    "name": {"en": "Search", "tr": "Arama"},
+    "commands": [
+      {"command": "grep -rn \"text\" .", "does": {"en": "Find a text in all files, with the line number", "tr": "Bir metni tüm dosyalarda satır numarasıyla arar"}},
+      {"command": "grep -i \"text\" file", "does": {"en": "Search without looking at capitals", "tr": "Büyük küçük harf ayırmadan arar"}},
+      {"command": "find . -name \"*.txt\"", "does": {"en": "Find files by name", "tr": "Dosyaları adına göre bulur"}},
+      {"command": "find . -iname \"*.jpg\"", "does": {"en": "Find files by name without looking at capitals", "tr": "Büyük küçük harf ayırmadan ada göre bulur"}},
+      {"command": "find . -type d -name src", "does": {"en": "Find folders by name", "tr": "Klasörleri adına göre bulur"}},
+      {"command": "find . -type f -empty", "does": {"en": "Find empty files", "tr": "Boş dosyaları bulur"}},
+      {"command": "find . -mtime -7", "does": {"en": "Find what changed in the last 7 days", "tr": "Son 7 günde değişenleri bulur"}},
+      {"command": "find . -size +100M", "does": {"en": "Find files over 100 MB", "tr": "100 MB üstü dosyaları bulur"}},
+      {"command": "which command", "does": {"en": "Show which program a command starts", "tr": "Bir komutun hangi programı çalıştırdığını gösterir"}}
+    ]
+  },
+  {
+    "name": {"en": "Archives", "tr": "Arşivler"},
+    "commands": [
+      {"command": "tar -czf files.tar.gz folder", "does": {"en": "Pack a folder into a tar.gz archive", "tr": "Bir klasörü tar.gz arşivine paketler"}},
+      {"command": "tar -xzf files.tar.gz", "does": {"en": "Unpack a tar.gz archive", "tr": "Bir tar.gz arşivini açar"}},
+      {"command": "tar -tzf files.tar.gz", "does": {"en": "Show what is in a tar.gz archive", "tr": "Bir tar.gz arşivinin içindekileri gösterir"}},
+      {"command": "tar -cjf files.tar.bz2 folder", "does": {"en": "Pack a folder into a tar.bz2 archive", "tr": "Bir klasörü tar.bz2 arşivine paketler"}},
+      {"command": "gzip file", "does": {"en": "Compress a file to file.gz", "tr": "Bir dosyayı file.gz olarak sıkıştırır"}},
+      {"command": "gunzip file.gz", "does": {"en": "Unpack a gz file", "tr": "Bir gz dosyasını açar"}},
+      {"command": "zip -r files.zip folder", "does": {"en": "Pack a folder into a zip file", "tr": "Bir klasörü zip dosyasına paketler"}},
+      {"command": "unzip files.zip", "does": {"en": "Unpack a zip file", "tr": "Bir zip dosyasını açar"}}
+    ]
+  },
+  {
+    "name": {"en": "Network", "tr": "Ağ"},
+    "commands": [
+      {"command": "ping -c 4 example.com", "does": {"en": "Check if a computer answers", "tr": "Bir bilgisayarın yanıt verip vermediğini dener"}},
+      {"command": "ip addr", "does": {"en": "Show the network addresses of this computer", "tr": "Bu bilgisayarın ağ adreslerini gösterir"}},
+      {"command": "ss -tulpn", "does": {"en": "Show which programs wait for connections", "tr": "Hangi programların bağlantı beklediğini gösterir"}},
+      {"command": "dig example.com", "does": {"en": "Look up the DNS records of a domain", "tr": "Bir alan adının DNS kayıtlarını sorgular"}},
+      {"command": "whois example.com", "does": {"en": "Show who registered a domain", "tr": "Bir alan adını kimin aldığını gösterir"}},
+      {"command": "curl -I https://example.com", "does": {"en": "Show only the headers of an answer", "tr": "Yanıtın yalnızca başlıklarını gösterir"}},
+      {"command": "curl -O https://example.com/file", "does": {"en": "Download a file", "tr": "Bir dosya indirir"}},
+      {"command": "wget -c https://example.com/file", "does": {"en": "Continue a download that stopped", "tr": "Yarım kalan indirmeye devam eder"}},
+      {"command": "ssh user@host", "does": {"en": "Open a shell on another computer", "tr": "Başka bir bilgisayarda kabuk açar"}},
+      {"command": "scp file user@host:/path", "does": {"en": "Copy a file to another computer", "tr": "Bir dosyayı başka bir bilgisayara kopyalar"}},
+      {"command": "rsync -av folder/ user@host:/path", "does": {"en": "Copy only what changed", "tr": "Yalnızca değişenleri kopyalar"}},
+      {"command": "sftp user@host", "does": {"en": "Send and fetch files over SSH", "tr": "SSH üzerinden dosya gönderir ve alır"}}
+    ]
+  },
+  {
+    "name": {"en": "System", "tr": "Sistem"},
+    "commands": [
+      {"command": "uname -a", "does": {"en": "Show the kernel and the hardware", "tr": "Çekirdeği ve donanımı gösterir"}},
+      {"command": "cat /etc/os-release", "does": {"en": "Show the distribution and its version", "tr": "Dağıtımı ve sürümünü gösterir"}},
+      {"command": "uptime", "does": {"en": "Show how long the system has been running", "tr": "Sistemin ne kadar süredir çalıştığını gösterir"}},
+      {"command": "df -h", "does": {"en": "Show the free space of every disk", "tr": "Her diskteki boş alanı gösterir"}},
+      {"command": "free -h", "does": {"en": "Show the memory in use", "tr": "Kullanılan belleği gösterir"}},
+      {"command": "lscpu", "does": {"en": "Show the processor", "tr": "İşlemciyi gösterir"}},
+      {"command": "ps aux", "does": {"en": "List all running programs", "tr": "Çalışan tüm programları listeler"}},
+      {"command": "top", "does": {"en": "Watch the running programs. Press q to quit", "tr": "Çalışan programları izler. Çıkmak için q"}},
+      {"command": "kill PID", "does": {"en": "Ask a program to stop, by its number", "tr": "Bir programdan numarasıyla kapanmasını ister"}},
+      {"command": "kill -9 PID", "does": {"en": "Stop a program at once. It can't save its work", "tr": "Bir programı hemen durdurur. İşini kaydedemez"}},
+      {"command": "systemctl status service", "does": {"en": "Show if a service is running", "tr": "Bir hizmetin çalışıp çalışmadığını gösterir"}},
+      {"command": "sudo systemctl restart service", "does": {"en": "Restart a service", "tr": "Bir hizmeti yeniden başlatır"}},
+      {"command": "journalctl -u service -f", "does": {"en": "Follow the log of a service", "tr": "Bir hizmetin günlüğünü canlı izler"}},
+      {"command": "sudo reboot", "does": {"en": "Restart the computer", "tr": "Bilgisayarı yeniden başlatır"}},
+      {"command": "sudo shutdown -h now", "does": {"en": "Turn the computer off", "tr": "Bilgisayarı kapatır"}},
+      {"command": "history", "does": {"en": "Show the commands you used", "tr": "Kullandığın komutları gösterir"}},
+      {"command": "man command", "does": {"en": "Open the manual of a command", "tr": "Bir komutun kılavuzunu açar"}}
+    ]
+  },
+  {
+    "name": {"en": "Users and permissions", "tr": "Kullanıcılar ve izinler"},
+    "commands": [
+      {"command": "whoami", "does": {"en": "Show your user name", "tr": "Kullanıcı adını gösterir"}},
+      {"command": "id", "does": {"en": "Show your user and groups", "tr": "Kullanıcını ve gruplarını gösterir"}},
+      {"command": "sudo command", "does": {"en": "Run a command as root", "tr": "Bir komutu root olarak çalıştırır"}},
+      {"command": "chmod +x file", "does": {"en": "Allow a file to be run", "tr": "Bir dosyaya çalıştırma izni verir"}},
+      {"command": "chmod 644 file", "does": {"en": "You can read and write, all others can only read", "tr": "Sen okuyup yazarsın, diğerleri yalnızca okur"}},
+      {"command": "chmod u+rw file", "does": {"en": "Give yourself permission to read and write", "tr": "Kendine okuma ve yazma izni verir"}},
+      {"command": "sudo chown user:group file", "does": {"en": "Change the owner of a file", "tr": "Bir dosyanın sahibini değiştirir"}},
+      {"command": "passwd", "does": {"en": "Change your password", "tr": "Parolanı değiştirir"}},
+      {"command": "sudo useradd -m name", "does": {"en": "Add a user with a home folder", "tr": "Ev klasörüyle birlikte kullanıcı ekler"}},
+      {"command": "sudo usermod -aG group name", "does": {"en": "Add a user to a group", "tr": "Bir kullanıcıyı gruba ekler"}},
+      {"command": "sudo usermod -L name", "does": {"en": "Lock the password of a user", "tr": "Bir kullanıcının parolasını kilitler"}},
+      {"command": "sudo userdel -r name", "does": {"en": "Delete a user and the home folder", "tr": "Kullanıcıyı ev klasörüyle siler"}}
+    ]
+  },
+  {
+    "name": {"en": "Git", "tr": "Git"},
+    "commands": [
+      {"command": "git clone URL", "does": {"en": "Copy a repository to this computer", "tr": "Bir depoyu bu bilgisayara kopyalar"}},
+      {"command": "git status", "does": {"en": "Show what changed", "tr": "Nelerin değiştiğini gösterir"}},
+      {"command": "git add -A", "does": {"en": "Prepare all changes for the next commit", "tr": "Tüm değişiklikleri sonraki commit için hazırlar"}},
+      {"command": "git commit -m \"message\"", "does": {"en": "Save the prepared changes", "tr": "Hazırlanan değişiklikleri kaydeder"}},
+      {"command": "git push", "does": {"en": "Send your commits to the server", "tr": "Commit'lerini sunucuya gönderir"}},
+      {"command": "git pull", "does": {"en": "Fetch the new commits and merge them", "tr": "Yeni commit'leri alır ve birleştirir"}},
+      {"command": "git switch -c branch", "does": {"en": "Create a branch and go to it", "tr": "Bir dal oluşturur ve ona geçer"}},
+      {"command": "git switch main", "does": {"en": "Go to the main branch", "tr": "main dalına geçer"}},
+      {"command": "git merge branch", "does": {"en": "Merge a branch into the current one", "tr": "Bir dalı bulunduğun dala birleştirir"}},
+      {"command": "git branch -d branch", "does": {"en": "Delete a merged branch", "tr": "Birleştirilmiş bir dalı siler"}},
+      {"command": "git log --oneline", "does": {"en": "Show the history, one line for each commit", "tr": "Geçmişi commit başına bir satırla gösterir"}},
+      {"command": "git diff", "does": {"en": "Show the changes that are not prepared yet", "tr": "Henüz hazırlanmamış değişiklikleri gösterir"}},
+      {"command": "git restore file", "does": {"en": "Throw away the changes in a file", "tr": "Bir dosyadaki değişiklikleri geri alır"}},
+      {"command": "git stash", "does": {"en": "Put your changes aside. Get them back with git stash pop", "tr": "Değişikliklerini kenara koyar. git stash pop geri getirir"}},
+      {"command": "git config --global user.name \"Name\"", "does": {"en": "Set the name on your commits", "tr": "Commit'lerindeki adı ayarlar"}},
+      {"command": "git config --global user.email \"mail\"", "does": {"en": "Set the email address on your commits", "tr": "Commit'lerindeki e-posta adresini ayarlar"}}
+    ]
+  },
+  {
+    "name": {"en": "APT (Debian, Ubuntu)", "tr": "APT (Debian, Ubuntu)"},
+    "commands": [
+      {"command": "sudo apt update", "does": {"en": "Fetch the list of new versions", "tr": "Yeni sürümlerin listesini alır"}},
+      {"command": "sudo apt upgrade", "does": {"en": "Install the new versions", "tr": "Yeni sürümleri kurar"}},
+      {"command": "sudo apt install package", "does": {"en": "Install a package", "tr": "Bir paketi kurar"}},
+      {"command": "sudo apt remove package", "does": {"en": "Remove a package and keep its settings", "tr": "Bir paketi kaldırır, ayarlarını bırakır"}},
+      {"command": "sudo apt purge package", "does": {"en": "Remove a package with its settings", "tr": "Bir paketi ayarlarıyla kaldırır"}},
+      {"command": "sudo apt autoremove", "does": {"en": "Remove packages that nothing needs", "tr": "Hiçbir şeyin gerek duymadığı paketleri kaldırır"}},
+      {"command": "apt search text", "does": {"en": "Search for a package", "tr": "Paket arar"}},
+      {"command": "apt show package", "does": {"en": "Show the details of a package", "tr": "Bir paketin ayrıntılarını gösterir"}},
+      {"command": "sudo dpkg -i package.deb", "does": {"en": "Install a package from a file", "tr": "Bir paketi dosyadan kurar"}}
+    ]
+  },
+  {
+    "name": {"en": "DNF (Fedora, RHEL)", "tr": "DNF (Fedora, RHEL)"},
+    "commands": [
+      {"command": "sudo dnf upgrade", "does": {"en": "Install all new versions", "tr": "Tüm yeni sürümleri kurar"}},
+      {"command": "sudo dnf install package", "does": {"en": "Install a package", "tr": "Bir paketi kurar"}},
+      {"command": "sudo dnf remove package", "does": {"en": "Remove a package", "tr": "Bir paketi kaldırır"}},
+      {"command": "dnf search text", "does": {"en": "Search for a package", "tr": "Paket arar"}},
+      {"command": "dnf info package", "does": {"en": "Show the details of a package", "tr": "Bir paketin ayrıntılarını gösterir"}},
+      {"command": "rpm -qa", "does": {"en": "List all installed packages", "tr": "Kurulu tüm paketleri listeler"}}
+    ]
+  },
+  {
+    "name": {"en": "Pacman (Arch)", "tr": "Pacman (Arch)"},
+    "commands": [
+      {"command": "sudo pacman -Syu", "does": {"en": "Install all new versions", "tr": "Tüm yeni sürümleri kurar"}},
+      {"command": "sudo pacman -S package", "does": {"en": "Install a package", "tr": "Bir paketi kurar"}},
+      {"command": "sudo pacman -Rs package", "does": {"en": "Remove a package and what only it needed", "tr": "Bir paketi ve yalnızca onun gerek duyduklarını kaldırır"}},
+      {"command": "pacman -Ss text", "does": {"en": "Search for a package", "tr": "Paket arar"}},
+      {"command": "pacman -Qi package", "does": {"en": "Show the details of an installed package", "tr": "Kurulu bir paketin ayrıntılarını gösterir"}},
+      {"command": "pacman -Q", "does": {"en": "List all installed packages", "tr": "Kurulu tüm paketleri listeler"}},
+      {"command": "pacman -Qdt", "does": {"en": "List packages that nothing needs", "tr": "Hiçbir şeyin gerek duymadığı paketleri listeler"}},
+      {"command": "sudo pacman -Sc", "does": {"en": "Delete old packages from the cache", "tr": "Önbellekteki eski paketleri siler"}},
+      {"command": "sudo pacman -U package.pkg.tar.zst", "does": {"en": "Install a package from a file", "tr": "Bir paketi dosyadan kurar"}}
+    ]
+  }
+]
